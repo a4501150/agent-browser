@@ -73,7 +73,7 @@ function run(cmd, args, opts = {}) {
   });
 }
 
-const EXPECTED_TOOL_COUNT = 32; // src/mcp: 32 tools, all always on (see CLAUDE.md).
+const EXPECTED_TOOL_COUNT = 32; // src/mcp: 32 tools, all always on (see AGENTS.md).
 
 function runCapture(cmd, cmdArgs, opts = {}) {
   return new Promise((resolve, reject) => {

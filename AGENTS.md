@@ -3,7 +3,7 @@
 ## What this repo is
 
 An MCP server that drives the patched Chromium from
-`/Users/jinyangli/src/undetected-chromium` (a patch store; **read its CLAUDE.md before
+`/Users/jinyangli/src/undetected-chromium` (a patch store; **read its AGENTS.md before
 touching anything about detection**). 32 tools, all always on, no capability system, zero
 required arguments.
 
@@ -530,14 +530,14 @@ the profile lock serialises them anyway.
 fires is also true on real Chrome *headed* — three of them probe Android-only APIs, one is
 the CSS `ActiveText` colour, and one is the OS light/dark setting, so the number moves
 with the theme rather than with headlessness. README has the full four-way measurement.
-Do not open a patch against it; the patch repo's CLAUDE.md explains why doing so would
+Do not open a patch against it; the patch repo's AGENTS.md explains why doing so would
 make the browser more identifiable, not less.
 
 ### The comparison column has to be measured, not borrowed
 
 README's Chrome column is `detection-check.mjs --binary "/Applications/Google
 Chrome.app/..."` — the same server, the same flags, only the binary swapped. It is *not*
-the table in the patch repo's CLAUDE.md, which launches Chrome standalone with
+the table in the patch repo's AGENTS.md, which launches Chrome standalone with
 `--headless=new` and no driver. Borrowing those numbers put three wrong values in the
 README at once: it claimed Chrome reports `navigator.webdriver: false` (it reports `true`
 here, because the driver is attached), `headless: 67%` (100%) and 3 sannysoft failures
